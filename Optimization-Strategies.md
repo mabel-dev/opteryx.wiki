@@ -2,10 +2,12 @@
 Strategy                     | Type         | Status
 :--------------------------- | :----------- | :----------
 [Split Conjunctive Predicates](#split-conjunctive-predicates) | Heuristic    | Implemented
+[Predicate Pushdown](#predicate-pushdown)                     | Schema-Aware | Implemented
+[Projection Pushdown](##projection-pushdown)                  | Schema-Aware | Implemented
 [Morsel Defragmentation](#morsel-defragmentation)             | Heuristic    | Designed
 [Predicate Rewriter](#predicate-rewriter)                     | Heuristic    | Considered
-[Aggregate Pushdown](#aggregate-pushdown)                     | Schema Aware | Considered
-[Literal JOIN rewrite](#literal-join-rewrite)                 | Schema Aware | Considered
+[Aggregate Pushdown](#aggregate-pushdown)                     | Schema-Aware | Considered
+[Literal JOIN rewrite](#literal-join-rewrite)                 | Schema-Aware | Considered
 [Use Heap Sort](#use-heap-sort)                               | Heuristic    | Considered
 [Use pass-thru DISTINCT](#use-pass-thru-distinct)             | Heuristic    | Considered
 [Limit Pushdown](#limit-pushdown)                             | Heuristic    | Considered
@@ -18,6 +20,10 @@ Strategy                     | Type         | Status
 
 
 ### Split Conjunctive Predicates
+
+### Predicate Pushdown
+
+### Projection Pushdown
 
 ### Morsel Defragmentation
 
